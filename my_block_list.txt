@@ -5,6 +5,11 @@
 @@||etahub.com^$important
 @@||adtng.com^$important 
 @@||video.sacdnssedge.com^$important
+||catalyst.adgrx.com^$important
+||fl.imgsniper.com^$important
+||adsmetadata.startappservice.com^$important
+||android-stream.lenta.tech^$important
+||vast.livejasmin.com^$important
 ||dr2.yandex.net^$important
 ||mixpanel.mts-link.ru^$important
 ||dmp.sbermarketing.ru^$important
